@@ -3,7 +3,7 @@
 import SwiftUI
 
 // Updated by set-version.bash
-let appVersion = "1.0.0"
+let appVersion = "6.12.10"
 let appBuildDate = "14-Dec-2026"
 
 @main
