@@ -37,6 +37,22 @@ A native SwiftUI **Wi-Fi and network inspector** for macOS. Shows the router you
 
 Connection details refresh every 3 s. Scans run on demand (toolbar or ⇧⌘S) or every 30 s with **Auto-scan** enabled.
 
+## Screenshots
+
+Network names, MAC/BSSID addresses, IPv6 addresses and host names have been masked in these samples.
+
+### Connection
+![Connection tab](screens/connections.png)
+
+### Nearby Networks
+![Nearby Networks tab](screens/nearby-networks.png)
+
+### Channels
+![Channels tab](screens/channels.png)
+
+### Interfaces
+![Interfaces tab](screens/interfaces.png)
+
 ## Location permission
 
 Since macOS 14.4, Apple hides Wi-Fi network names (SSID) and router addresses (BSSID) from any app that does not have **Location Services** permission. On first launch the app asks for it; your location itself is never read. If you denied it, use the **Open Location Settings** button in the yellow banner and enable *Mac Net Tool*.
